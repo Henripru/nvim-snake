@@ -18,6 +18,7 @@ if vim.g.neovide then
   vim.opt.shellcmdflag = '-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Command'
   vim.opt.shellquote = ''
   vim.opt.shellxquote = ''
+  vim.o.guifont = 'Berkeley Mono'
 end
 
 -- Set to true if you have a Nerd Font installed and selected in the terminal
@@ -87,7 +88,7 @@ vim.opt.inccommand = 'split'
 vim.opt.cursorline = true
 
 -- Minimal number of screen lines to keep above and below the cursor.
-vim.opt.scrolloff = 999
+vim.opt.scrolloff = 3
 
 -- [[ Basic Keymaps ]]
 --  See `:help vim.keymap.set()`
